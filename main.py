@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "ETH closes tomorrow at $1,385. Thesis: ETH held the $1,243 low after a -19% week, leverage is flushed, and weekend short-covering lifts it toward $1,400. Invalidation: a daily close below $1,243 opens $1,150."
+LINE = "ETH closes tomorrow at $1,385. Thesis: ETH held the $1,243 Dec 5 low after a -19% week, the leverage flush is done, and weekend short-covering carries it back toward the $1,400 round number. Invalidation: a daily close below $1,243 breaks the low and opens $1,150."
 
 
 def main():
